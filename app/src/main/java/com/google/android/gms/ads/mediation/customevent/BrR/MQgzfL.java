@@ -1,0 +1,57 @@
+package com.google.android.gms.ads.mediation.customevent.BrR;
+
+/* JADX INFO: loaded from: classes.dex */
+public class MQgzfL {
+    public static String CYhEw;
+    public static String CqPw;
+    public static String DiJMyeNpwxTc;
+    public static String JIbsTKsTzOCvxk;
+    public static String JMeTDeXdBf;
+    public static String JRMksXgNhqvzZU;
+    public static String JlPymNqZ;
+    public static String JvhZoiSRbPZTs;
+    public static String KMVa;
+    public static String LMXZFMPEWYbmZrr;
+    public static String LUe;
+    public static String MGpfsxHs;
+    public static String MZVBhhWK;
+    public static String PVRbVsjemG;
+    public static String UfflwsDYUTBMO;
+    public static String VMvUHNFiP;
+    public static String WAPmrqni;
+    public static String WTHXbFSGM;
+    public static String YOfyjksTf;
+    public static String ZrzgNBBJi;
+    public static String akuwLkQVK;
+    public static String dUzZrLWBULVbwHs;
+    public static String djPwxaQyIxQj;
+    public static String drxuiUKBpY;
+    public static String ewgbuTpuXPhfkzM;
+    public static String ggaSp;
+    public static String hZDSUIldlhVCz;
+    public static String iTEbrTHx;
+    public static String iXuJnP;
+    public static String iiICvXx;
+    public static String jzmXY;
+    public static String kIIqWuwumnWrru;
+    public static String kqu;
+    public static String ksFIy;
+    public static String lICyeoF;
+    public static String lUKKFJeuimB;
+    public static String lsAQbNWFrAX;
+    public static String lvUaHGG;
+    public static String nRTlarcbXVK;
+    public static String nfQuXqgMPJokOc;
+    public static String oDSGwahwncHW;
+    public static String pGBIe;
+    public static String qGkmd;
+    public static String rdPn;
+    public static String shFDkNRbNFyv;
+    public static String szsxFiBwp;
+    public static String tEhCXczhNtG;
+    public static String txiw;
+    public static String vYkmLddIA;
+    public static String yIyIPGoJQj;
+    public static String yakcwRj;
+    public static String yhJ;
+}

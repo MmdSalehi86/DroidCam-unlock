@@ -1,0 +1,19 @@
+package com.google.android.gms.common.moduleinstall.internal;
+
+import com.google.android.gms.common.api.internal.RemoteCall;
+import com.google.android.gms.tasks.TaskCompletionSource;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final /* synthetic */ class zal implements RemoteCall {
+
+    /* JADX INFO: renamed from: ဢóᰆÊ㷀ÜⶔÆ㩅ªᬍºዡEዊcᚙrᑒî㳌QዿøⰇTὮnᐪÌ㡫pᐷu㛤W㼃õⅦe㨤UᶴÈ㖿ÉἱÚὟz㪸ûⅱyⱪÅクÃ㯯Äẵï㐬Ý, reason: contains not printable characters */
+    public final /* synthetic */ ApiFeatureRequest f25918EcrQTnpuWeUzy;
+
+    /* JADX INFO: renamed from: 㓕È㬷É㪄Ú㬴z㘃û㥑y㗦Å㩓Ã㒐ÄᣱïⶌÝᆴh㧾ôⶦKㅍÏᆆÂ㼁qンÍ㐒k㧧FሿV㬖çἝOᕥÕ㗅ØᆢXἪÞ㺥ö㟿Ò, reason: contains not printable characters */
+    public final /* synthetic */ zay f25919zyhKqkFVOX;
+
+    @Override // com.google.android.gms.common.api.internal.RemoteCall
+    public final void accept(Object obj, Object obj2) {
+        ((zaf) ((zaz) obj).m28408Cixm()).m28679ZsNJMlCi(new zar(this.f25919zyhKqkFVOX, (TaskCompletionSource) obj2), this.f25918EcrQTnpuWeUzy);
+    }
+}

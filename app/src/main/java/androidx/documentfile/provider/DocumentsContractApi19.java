@@ -1,0 +1,7 @@
+package androidx.documentfile.provider;
+
+/* JADX INFO: loaded from: classes.dex */
+class DocumentsContractApi19 {
+    private DocumentsContractApi19() {
+    }
+}

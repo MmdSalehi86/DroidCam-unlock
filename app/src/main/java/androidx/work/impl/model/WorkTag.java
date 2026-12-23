@@ -1,0 +1,16 @@
+package androidx.work.impl.model;
+
+/* JADX INFO: loaded from: classes.dex */
+public class WorkTag {
+
+    /* JADX INFO: renamed from: ဢóᰆÊ㷀ÜⶔÆ㩅ªᬍºዡEዊcᚙrᑒî㳌QዿøⰇTὮnᐪÌ㡫pᐷu㛤W㼃õⅦe㨤UᶴÈ㖿ÉἱÚὟz㪸ûⅱyⱪÅクÃ㯯Äẵï㐬Ý, reason: contains not printable characters */
+    public final String f16044EcrQTnpuWeUzy;
+
+    /* JADX INFO: renamed from: 㓕È㬷É㪄Ú㬴z㘃û㥑y㗦Å㩓Ã㒐ÄᣱïⶌÝᆴh㧾ôⶦKㅍÏᆆÂ㼁qンÍ㐒k㧧FሿV㬖çἝOᕥÕ㗅ØᆢXἪÞ㺥ö㟿Ò, reason: contains not printable characters */
+    public final String f16045zyhKqkFVOX;
+
+    public WorkTag(String str, String str2) {
+        this.f16045zyhKqkFVOX = str;
+        this.f16044EcrQTnpuWeUzy = str2;
+    }
+}

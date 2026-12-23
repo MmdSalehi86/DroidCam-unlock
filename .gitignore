@@ -1,0 +1,7 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+apktool_out/

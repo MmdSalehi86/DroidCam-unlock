@@ -1,0 +1,23 @@
+package com.google.android.gms.internal.ads;
+
+import android.app.Activity;
+import android.app.Application;
+import java.util.Objects;
+
+/* JADX INFO: loaded from: classes2.dex */
+final class zzbey implements zzbfd {
+
+    /* JADX INFO: renamed from: 㓕È㬷É㪄Ú㬴z㘃û㥑y㗦Å㩓Ã㒐ÄᣱïⶌÝᆴh㧾ôⶦKㅍÏᆆÂ㼁qンÍ㐒k㧧FሿV㬖çἝOᕥÕ㗅ØᆢXἪÞ㺥ö㟿Ò, reason: contains not printable characters */
+    public final /* synthetic */ Activity f29201zyhKqkFVOX;
+
+    public zzbey(zzbfe zzbfeVar, Activity activity) {
+        this.f29201zyhKqkFVOX = activity;
+        Objects.requireNonNull(zzbfeVar);
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzbfd
+    /* JADX INFO: renamed from: 㓕È㬷É㪄Ú㬴z㘃û㥑y㗦Å㩓Ã㒐ÄᣱïⶌÝᆴh㧾ôⶦKㅍÏᆆÂ㼁qンÍ㐒k㧧FሿV㬖çἝOᕥÕ㗅ØᆢXἪÞ㺥ö㟿Ò */
+    public final void mo30944zyhKqkFVOX(Application.ActivityLifecycleCallbacks activityLifecycleCallbacks) {
+        activityLifecycleCallbacks.onActivityResumed(this.f29201zyhKqkFVOX);
+    }
+}

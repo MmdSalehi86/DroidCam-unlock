@@ -1,0 +1,11 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes2.dex */
+final /* synthetic */ class zzbw implements Runnable {
+    public /* synthetic */ zzbw(zzbx zzbxVar) {
+    }
+
+    @Override // java.lang.Runnable
+    public final /* synthetic */ void run() {
+    }
+}

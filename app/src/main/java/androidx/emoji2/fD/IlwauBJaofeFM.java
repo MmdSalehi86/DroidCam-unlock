@@ -1,0 +1,54 @@
+package androidx.emoji2.fD;
+
+/* JADX INFO: loaded from: classes.dex */
+public class IlwauBJaofeFM {
+    public static String AYjlLHEHPws;
+    public static String BOlfT;
+    public static String BWQPxjd;
+    public static String ELODXQpEbCxYWz;
+    public static String GsEbYiC;
+    public static String HZcXkyIuikxM;
+    public static String HdnbuIkKVX;
+    public static String HrJpHYXqMCGKs;
+    public static String IKjjPvmZIVyoD;
+    public static String IOZcyWX;
+    public static String IqsXIeulPXyXn;
+    public static String Jfx;
+    public static String JurQI;
+    public static String KytswaMvKClxm;
+    public static String MIDRASlNCxetoCH;
+    public static String NXmDgULbopGYvMP;
+    public static String NfwKBfOFoyFz;
+    public static String PEPqv;
+    public static String PMXHtO;
+    public static String QcuU;
+    public static String SlWbHWRec;
+    public static String UFhFEaLOBZpdv;
+    public static String WiffeNcbWM;
+    public static String WzXMUsDuMdKwf;
+    public static String XVQZGfhHhaCIr;
+    public static String YgJGsgpIpnpcXYE;
+    public static String akxvcOEcN;
+    public static String arRpGmt;
+    public static String asqbvNCmwZg;
+    public static String atlBtPEYH;
+    public static String cbAjpnINS;
+    public static String czAZhdrXSGLw;
+    public static String eqAVhDvzjdPBy;
+    public static String hCcySfrqArYYr;
+    public static String hVryHHfPcvDo;
+    public static String lnvkSzwEIvkA;
+    public static String mGQyR;
+    public static String mMvyW;
+    public static String maKSqUCrDGy;
+    public static String nDiVdLEzSaLDqT;
+    public static String oEzrthawfmtiAMh;
+    public static String pcZLQstWFMKpwID;
+    public static String rMyYfhRmRrflbtG;
+    public static String rXrhCTwDxmctn;
+    public static String sjP;
+    public static String uWnb;
+    public static String vWmQJXQBKbqLawN;
+    public static String xfNCuyoqN;
+    public static String yXGZErK;
+}
