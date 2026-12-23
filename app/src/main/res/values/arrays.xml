@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="af_list1">
+        <item>@string/af_normal</item>
+        <item>@string/af_macro</item>
+        <item>@string/af_continuous_video</item>
+        <item>@string/af_infinity</item>
+    </array>
+    <array name="af_list2">
+        <item>@string/af_normal</item>
+        <item>@string/af_macro</item>
+        <item>@string/af_continuous_video</item>
+        <item>@string/af_infinity</item>
+        <item>@string/manual</item>
+    </array>
+    <array name="antiFlickers">
+        <item>@string/automatic</item>
+        <item>@string/off</item>
+        <item>50 Hz</item>
+        <item>60 Hz</item>
+    </array>
+    <array name="audioChannels">
+        <item>@string/mono</item>
+        <item>@string/stereo</item>
+    </array>
+    <array name="audioRates">
+        <item>64 kbps</item>
+        <item>96 kbps</item>
+        <item>128 kbps</item>
+        <item>160 kbps</item>
+        <item>192 kbps</item>
+    </array>
+    <array name="audioSampleRates">
+        <item>8 kHz</item>
+        <item>16 kHz</item>
+        <item>32 kHz</item>
+        <item>44.1 kHz</item>
+        <item>48 kHz</item>
+    </array>
+    <array name="audioSources">
+        <item>@string/automatic</item>
+        <item>@string/microphone</item>
+        <item>@string/camera</item>
+        <item>@string/source_voip</item>
+    </array>
+    <array name="autoDimTimes">
+        <item>@string/off</item>
+        <item>45 sec</item>
+        <item>60 sec</item>
+        <item>90 sec</item>
+        <item>2 min</item>
+        <item>3 min</item>
+        <item>5 min</item>
+    </array>
+    <array name="double_tap_list">
+        <item>@string/off</item>
+        <item>@string/cycle_camera</item>
+        <item>@string/cycle_zoom</item>
+    </array>
+    <array name="frameRates">
+        <item>24 FPS</item>
+        <item>30 FPS</item>
+        <item>48 FPS</item>
+        <item>50 FPS</item>
+        <item>60 FPS</item>
+    </array>
+    <array name="frameRatesMin">
+        <item>@string/automatic</item>
+        <item>@string/min_fps_tar</item>
+    </array>
+    <array name="iFrameRates">
+        <item>1 sec</item>
+        <item>2s</item>
+        <item>3s</item>
+        <item>4s</item>
+        <item>5s</item>
+        <item>8s</item>
+        <item>10s</item>
+    </array>
+    <array name="jpgMaxs">
+        <item>90%</item>
+        <item>85% (High)</item>
+        <item>80%</item>
+        <item>75% (Normal)</item>
+        <item>70%</item>
+        <item>60% (Low)</item>
+        <item>50%</item>
+    </array>
+    <array name="listValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+    </array>
+    <array name="noiseReductionModes">
+        <item>@string/automatic</item>
+        <item>@string/off</item>
+        <item>@string/low</item>
+        <item>@string/high</item>
+    </array>
+    <array name="oisModes">
+        <item>@string/off</item>
+        <item>@string/automatic</item>
+    </array>
+    <array name="on_off_list">
+        <item>@string/off</item>
+        <item>@string/on</item>
+    </array>
+    <array name="optionList">
+        <item>Option 1</item>
+        <item>Option 2</item>
+        <item>Option 3</item>
+    </array>
+    <array name="q_s">
+        <item>@string/low</item>
+        <item>@string/normal</item>
+        <item>@string/high</item>
+        <item>@string/very_high</item>
+    </array>
+    <array name="videoRates">
+        <item>1 Mbps</item>
+        <item>1.5 Mbps</item>
+        <item>2 Mbps</item>
+        <item>2.5 Mbps</item>
+        <item>3 Mbps</item>
+        <item>4 Mbps</item>
+        <item>5 Mbps</item>
+        <item>8 Mbps</item>
+        <item>10 Mbps</item>
+        <item>12 Mbps</item>
+        <item>16 Mbps</item>
+        <item>20 Mbps</item>
+        <item>24 Mbps</item>
+        <item>32 Mbps</item>
+        <item>35 Mbps</item>
+        <item>40 Mbps</item>
+    </array>
+    <array name="wb_list">
+        <item>@string/awb</item>
+        <item>@string/wb_incandescent</item>
+        <item>@string/wb_fluorescent_warm</item>
+        <item>@string/wb_twilight</item>
+        <item>@string/wb_fluorescent</item>
+        <item>@string/wb_daylight</item>
+        <item>@string/wb_daylight_cloudy</item>
+        <item>@string/wb_shade</item>
+    </array>
+    <array name="wb_list2">
+        <item>@string/automatic</item>
+        <item>@string/wb_incandescent</item>
+        <item>@string/wb_fluorescent_warm</item>
+        <item>@string/wb_twilight</item>
+        <item>@string/wb_fluorescent</item>
+        <item>@string/wb_daylight</item>
+        <item>@string/wb_daylight_cloudy</item>
+        <item>@string/wb_shade</item>
+        <item>@string/manual</item>
+    </array>
+    <array name="zoomSpeedTimes">
+        <item>None (instant)</item>
+        <item>5ms</item>
+        <item>8ms</item>
+        <item>10ms</item>
+        <item>15ms</item>
+        <item>20ms</item>
+        <item>25ms</item>
+        <item>30ms</item>
+        <item>40ms</item>
+        <item>50ms</item>
+    </array>
+</resources>

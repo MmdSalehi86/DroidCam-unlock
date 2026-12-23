@@ -1,0 +1,40 @@
+package com.google.android.gms.internal.consent_sdk;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class zzia extends zzqm implements zzrr {
+    private static final zzia zzb;
+    private int zzd;
+    private int zze;
+
+    static {
+        zzia zziaVar = new zzia();
+        zzb = zziaVar;
+        zzqm.m41941hKqkFVOX(zzia.class, zziaVar);
+    }
+
+    private zzia() {
+    }
+
+    @Override // com.google.android.gms.internal.consent_sdk.zzqm
+    /* JADX INFO: renamed from: 㐶ÌᐛpぉuፆWἡõⷋe㻇UᐥÈᙈÉᐨÚ㰑z㘐ûኬyᚉÅὕÃ㞨Ä㐯ï㢣Ýㅲh㿵ô㓛K */
+    public final Object mo41637puWeUzyhK(int i, Object obj, Object obj2) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return zzqm.m41938xm(zzb, "\u0004\u0001\u0000\u0001\u0002\u0002\u0001\u0000\u0000\u0000\u0002᠌\u0000", new Object[]{"zzd", "zze", zzhz.f45681zyhKqkFVOX});
+        }
+        if (i2 == 3) {
+            return new zzia();
+        }
+        zzib zzibVar = null;
+        if (i2 == 4) {
+            return new zzhy(zzibVar);
+        }
+        if (i2 == 5) {
+            return zzb;
+        }
+        throw null;
+    }
+}

@@ -1,0 +1,50 @@
+package com.inmobi.media;
+
+import android.graphics.Camera;
+import android.graphics.Matrix;
+import android.view.animation.Animation;
+import android.view.animation.Transformation;
+
+/* JADX INFO: renamed from: com.inmobi.media.z1, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes3.dex */
+public final class C3257z1 extends Animation {
+    public final float b;
+    public final float c;
+    public Camera e;
+    public final float a = 90.0f;
+    public final boolean d = true;
+
+    public C3257z1(float f, float f2) {
+        this.b = f;
+        this.c = f2;
+    }
+
+    @Override // android.view.animation.Animation
+    public final void applyTransformation(float f, Transformation transformation) {
+        com.dev47apps.obsdroidcam.N.m18278jtfZsNJMlC(transformation, "t");
+        float f2 = ((this.a - 0.0f) * f) + 0.0f;
+        float f3 = this.b;
+        float f4 = this.c;
+        Camera camera = this.e;
+        Matrix matrix = transformation.getMatrix();
+        if (camera != null) {
+            camera.save();
+            if (this.d) {
+                camera.translate(0.0f, 0.0f, f * 0.0f);
+            } else {
+                camera.translate(0.0f, 0.0f, (1.0f - f) * 0.0f);
+            }
+            camera.rotateY(f2);
+            camera.getMatrix(matrix);
+            camera.restore();
+        }
+        matrix.preTranslate(-f3, -f4);
+        matrix.postTranslate(f3, f4);
+    }
+
+    @Override // android.view.animation.Animation
+    public final void initialize(int i, int i2, int i3, int i4) {
+        super.initialize(i, i2, i3, i4);
+        this.e = new Camera();
+    }
+}

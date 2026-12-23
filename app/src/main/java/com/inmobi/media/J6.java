@@ -1,0 +1,33 @@
+package com.inmobi.media;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class J6 extends K6 {
+    public final Jl a;
+
+    public J6() {
+        this.a = null;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof J6) && com.dev47apps.obsdroidcam.N.m18265EcrQTnpuWeUzy(this.a, ((J6) obj).a);
+    }
+
+    public final int hashCode() {
+        Jl jl = this.a;
+        if (jl == null) {
+            return 0;
+        }
+        return jl.hashCode();
+    }
+
+    public final String toString() {
+        return "UnAvailable(vastBeaconData=" + this.a + ")";
+    }
+
+    public J6(Jl jl) {
+        this.a = jl;
+    }
+}

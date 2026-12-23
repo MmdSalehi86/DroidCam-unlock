@@ -1,0 +1,21 @@
+package com.google.android.gms.internal.consent_sdk;
+
+import java.util.Objects;
+
+/* JADX INFO: loaded from: classes2.dex */
+final class zzag implements zztk {
+
+    /* JADX INFO: renamed from: 㓕È㬷É㪄Ú㬴z㘃û㥑y㗦Å㩓Ã㒐ÄᣱïⶌÝᆴh㧾ôⶦKㅍÏᆆÂ㼁qンÍ㐒k㧧FሿV㬖çἝOᕥÕ㗅ØᆢXἪÞ㺥ö㟿Ò, reason: contains not printable characters */
+    public final /* synthetic */ zzah f45428zyhKqkFVOX;
+
+    public zzag(zzah zzahVar) {
+        Objects.requireNonNull(zzahVar);
+        this.f45428zyhKqkFVOX = zzahVar;
+    }
+
+    @Override // com.google.android.gms.internal.consent_sdk.zztm
+    /* JADX INFO: renamed from: ဢóᰆÊ㷀ÜⶔÆ㩅ªᬍºዡEዊcᚙrᑒî㳌QዿøⰇTὮnᐪÌ㡫pᐷu㛤W㼃õⅦe㨤UᶴÈ㖿ÉἱÚὟz㪸ûⅱyⱪÅクÃ㯯Äẵï㐬Ý */
+    public final /* bridge */ /* synthetic */ Object mo41497EcrQTnpuWeUzy() {
+        return new zzaj(this.f45428zyhKqkFVOX.f45429EcrQTnpuWeUzy, null);
+    }
+}
